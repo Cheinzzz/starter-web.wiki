@@ -5,3 +5,6 @@
 ## Purpose
 
 ## How to Contribute
+
+###copyright
+preserved all.
